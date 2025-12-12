@@ -1,0 +1,73 @@
+/* styles.css */
+body {
+    margin: 0;
+    padding: 0;
+    background: #333; /* dark grey */
+    font-family: Arial, sans-serif;
+    color: white;
+}
+
+nav {
+    background: lightblue;
+    padding: 15px;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    padding: 0;
+    margin: 0;
+}
+
+nav ul li a {
+    color: black;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 18px;
+}
+
+.section {
+    padding: 40px;
+}
+
+/* Home layout */
+.home-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 40px;
+}
+
+.home-container img {
+    width: 250px;
+    border-radius: 10px;
+}
+
+/* Login form */
+.center {
+    text-align: center;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    width: 300px;
+    margin: 0 auto;
+    gap: 15px;
+}
+
+input {
+    padding: 12px;
+    border: none;
+    border-radius: 5px;
+}
+
+button {
+    padding: 12px;
+    border: none;
+    background: lightblue;
+    font-weight: bold;
+    border-radius: 5px;
+}
